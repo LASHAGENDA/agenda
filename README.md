@@ -1,2 +1,2 @@
 # agenda
-segli qui il tuo futuro e non dimenticare mai il passato con agenda
+Choose your future here, and never forget the past—with an agenda.
